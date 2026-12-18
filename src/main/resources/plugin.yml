@@ -1,0 +1,19 @@
+name: ${project.name}
+version: ${project.version}
+main: com.example.thirtytwok.ThirtyTwoKPlugin
+api-version: '1.20'
+description: ${project.description}
+author: example
+folia-supported: false
+
+commands:
+  '32k':
+    description: Get a shulker box full of top-tier 100-level enchanted gear.
+    usage: /32k get
+    permission: 32k.get
+    permission-message: '&cYou do not have permission to use /32k.'
+
+permissions:
+  32k.get:
+    description: Allows getting the enchanted gear gift box.
+    default: op
